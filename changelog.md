@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 (Node.js support requirements have sometimes increased in minor or patch releases.)
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [3.0.3] - 2026-12-02
+
+### Documentation
+
+- Simplify the readme’s pull request guidance, describe the roles of ksc, mdat, and chagent, and link to the new changelog.
+
+### Maintenance
+
+- Run chagent (`^0.9.0`) during `pnpm release` and include the updated changelog in the release commit.
+- Update the GitHub release-note action to v3 and refresh the actions used for release publishing, CI, dependency updates, and repository metadata.
+- Refresh development dependencies, including shared-config, mdat, tsdown, and Vitest, and update pnpm to 12.25.1.
+- Use shared-config defaults to exclude the changelog from CSpell and ESLint checks and ignore chagent in Knip.
+- Remove the obsolete `unrs-resolver` build approval and exempt chagent 0.9.0 from pnpm’s minimum release age.
+
 ## [3.0.2] - 2026-11-01
 
 ### Maintenance
@@ -169,3 +185,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [3.0.0]: https://github.com/kitschpatrol/mdat-plugin-example/compare/v2.0.1...v3.0.0
 [3.0.1]: https://github.com/kitschpatrol/mdat-plugin-example/compare/v3.0.0...v3.0.1
 [3.0.2]: https://github.com/kitschpatrol/mdat-plugin-example/compare/v3.0.1...v3.0.2
+[3.0.3]: https://github.com/kitschpatrol/mdat-plugin-example/compare/v3.0.2...v3.0.3
